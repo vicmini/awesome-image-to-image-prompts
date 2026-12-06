@@ -15,7 +15,7 @@
   </tr>
 </table>
 
-A collection of <!-- TOTAL -->820<!-- /TOTAL --> copy-ready **image to image AI prompts** and text-to-image prompts, organized by task: restore an old photo, change the background, swap an outfit, make a headshot, stage a room, shoot a product, swap gender, turn a photo into a figurine, make a Christmas card or turn a selfie into game art. Every prompt is plain English and works with instruction-based image editors such as GPT Image, Nano Banana, Seedream 5.5, Kling Image and FLUX Kontext.
+A collection of <!-- TOTAL -->821<!-- /TOTAL --> copy-ready **image to image AI prompts** and text-to-image prompts, organized by task: restore an old photo, change the background, swap an outfit, make a headshot, stage a room, shoot a product, swap gender, turn a photo into a figurine, make a Christmas card or turn a selfie into game art. Every prompt is plain English and works with instruction-based image editors such as GPT Image, Nano Banana, Seedream 5.5, Kling Image and FLUX Kontext.
 
 All prompts are in plain files you can clone, search and reuse: one Markdown file per category, plus `prompts.json` and `prompts.csv` with everything in one place.
 
@@ -151,7 +151,7 @@ For gender swap results, see the [gender swap AI examples on PictCraft](https://
 ## All categories
 
 <!-- CATEGORIES:START -->
-**Image-to-image** (580)
+**Image-to-image** (581)
 
 | Category | Prompts |
 |---|---|
@@ -167,7 +167,7 @@ For gender swap results, see the [gender swap AI examples on PictCraft](https://
 | [Change lighting, weather and season](prompts/image-to-image/light-weather-season.md) | 30 |
 | [Outfit swap and virtual try-on](prompts/image-to-image/outfit-try-on.md) | 50 |
 | [Pets](prompts/image-to-image/pets.md) | 30 |
-| [Product photos](prompts/image-to-image/product-photo.md) | 30 |
+| [Product photos](prompts/image-to-image/product-photo.md) | 31 |
 | [Remove, add and expand](prompts/image-to-image/remove-add-expand.md) | 30 |
 | [Restore and colorize old photos](prompts/image-to-image/restore-colorize.md) | 30 |
 | [Sketch to render](prompts/image-to-image/sketch-to-render.md) | 30 |

@@ -241,3 +241,13 @@ Tags: product, listing, clean
 ```text
 Show this backpack from a straight side view on pure white, evenly lit with no strong shadows, leaving empty space on the right for text. Keep the bag's color, zippers and pockets exactly as they are.
 ```
+
+## 31. Marketplace thumbnail crop-safe packshot
+
+Tags: product, marketplace, safe crop
+
+```text
+Use the supplied approved packshot of a boxed desk timer. Extend only the empty studio backdrop so the same centered master can be reviewed as a square image and a tight vertical marketplace thumbnail. Keep the front panel, model lettering, box edges and physical proportions unchanged. Leave a clean margin equal to about one sixth of the frame around the product where possible. Continue the original surface and soft contact shadow beyond the existing edges. Do not add props, depicted features, captions or badges. If either preview crop cuts a product edge or hides the model name, reject the edit and request a wider source.
+```
+
+Original prompt by a [Giky API](https://gikyapi.com/) maintainer. Review both thumbnail crops before sending a final image.
